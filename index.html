@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="/design.jpeg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Racer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <div class="speed-container">
+        <span id="speedValue">0</span>
+        <span id="speedUnit">KM/H</span>
+      </div>
+      <div class="distance-container">
+        Distance: <span id="distanceValue">0.00</span> km
+      </div>
+      <div class="controls-hint">
+        Use Arrow Keys to Drive<br>Spacebar to Brake
+      </div>
+    </div>
+    <div id="gameOver" style="display: none;">
+      <h1>CRASHED!</h1>
+      <p>Press <span>SPACEBAR</span> or <span>R</span> to Restart</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
